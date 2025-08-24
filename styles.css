@@ -1,0 +1,276 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;    
+  padding: 0;
+}
+
+body {
+    display:grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: auto auto 1fr;
+    min-height: 100vh;
+}
+
+.sidebar {
+    grid-column: 1 / 2;
+    grid-row: 1/4;
+    background-color: rgb(87, 87, 244);
+    color:white;
+
+}
+
+.sidebar a {
+    color: inherit;    
+    text-decoration: none;  
+}
+
+.sidebar .heading {
+    margin: 20px 20px 20px 10px;
+    font-size: 2rem;
+    display: inline-flex;
+    gap: 7px;
+    align-items: center;
+}
+
+.sidebar li {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+}
+
+.sidebar ul {
+    list-style: none;
+    margin:0;
+}
+
+.sidebar .navigation ul, .sidebar .utilities ul{
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px;
+}
+
+.sidebar .navigation img, .sidebar .utilities img {
+    width: 1em;
+    height: 1em;
+}
+
+.sidebar .navigation, .sidebar .utilities {
+    font-size: 1.2rem;
+}
+
+.sidebar .navigation {
+    margin-bottom: 20px;
+}
+
+.sidebar .heading img {
+    width: 1em;
+    height: 1em;
+}
+
+.header, .upper-section, .main-section {
+    grid-column: 2/3;
+}
+
+.header {
+    display: flex;
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .search-section {
+    font-size: 1.7rem; 
+    display: flex;
+    gap: 15px;
+    flex:1;
+    max-width: 60%;
+    align-items: center;
+}
+
+.header .search-section img {
+    width:1em;
+    height:1em;
+}
+
+.header .search-section input{
+    border-radius: 15px;
+    background-color: rgb(229, 237, 248);
+    height: 1.8em;
+    flex:1;
+    border:none;
+    outline: none;
+    font-size:1.2rem;
+}
+
+
+.header .profile-and-alerts {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header .profile-and-alerts .alerts {
+    width:1em;
+    height:1em;
+}
+
+.header .display-picture {
+    border-radius: 50%;
+    width:2em;
+    height:2em;
+}
+
+.header .profile-and-alerts{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.upper-section {
+    display: flex;
+    padding: 20px 40px;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 20px -15px rgba(0,0,0,0.5);
+    position: relative;
+    z-index: 2
+
+}
+
+.upper-section .greeting {
+    display: flex;
+    gap:15px;
+    align-items: center;
+
+}
+
+.upper-section .buttons {
+    display: flex;
+    gap:15px;
+}
+
+.upper-section button {
+    padding: 10px 20px;
+    background-color: rgb(87, 87, 244);
+    color:white;
+    border-radius: 15px;
+    border:none;
+    font-size:1rem;  
+    font-weight: 600; 
+}
+
+.upper-section img {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+}
+
+.upper-section .greeting-text {
+    font-size: 1.2rem;
+}
+
+.upper-section .name {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.main-section {
+    padding: 15px 20px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 4fr 1.5fr;
+    background-color: #E2E8F0;
+}
+
+.projects {
+    padding: 5px;
+    grid-column: 1 / 2;
+    grid-row: 1 / 4;
+}
+
+.announcements, .trending {
+    padding: 5px;
+    grid-column: 2 / 3;
+}
+
+.main-section .heading {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin:15px 15px 15px 0;
+}
+
+.projects .cards-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    overflow-y: auto;
+}
+
+.projects .cards-section .card {
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    gap:6px;
+    border-left: 7px solid orange;
+    border-radius: 7px;
+    background-color: white;
+
+}
+
+.card .icons {
+    margin-top: auto;
+    padding-top: 5px;
+    align-self: flex-end;
+    display: flex;
+    gap:15px;
+}
+
+.card .icons img {
+    width: 1.2em;
+    height: 1.2em;
+}
+.card .project-name {
+    font-size:1.2rem;
+    font-weight: 600;
+}
+
+.announcements .cards-section, .trending .profiles-section{
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.announcements .cards-section .heading, .profile-card .username {
+    font-size: 1rem;
+    font-weight: 600;
+    margin:2px;
+}
+
+.announcements .text, .profile-card .project-name {
+    font-size: 0.8rem;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+
+.profile-card .text {
+    display: flex;
+    flex-direction: column;
+    gap:2px;
+}
+
+.profile-card img {
+    border-radius:50%;
+    width:2.2em;
+    height: 2.2em;
+}
+
